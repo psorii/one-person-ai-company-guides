@@ -83,7 +83,7 @@ next: <一个动作>
 每份 brief 给一个专属路径；需要别的路径就先问。
 
 ### 多少钱？
-创始价每月 $9.99。详见[价格页](https://xynex.sekai.center/pricing)。
+创始价每月 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -92,7 +92,7 @@ next: <一个动作>
   "mainEntity": [
     {"@type": "Question", "name": "该开几个会话？", "acceptedAnswer": {"@type": "Answer", "text": "先三个：主管、开发、检查。等状态笔记能稳定读一周，再加第四个。"}},
     {"@type": "Question", "name": "怎么避免两个会话改同一个文件？", "acceptedAnswer": {"@type": "Answer", "text": "每份 brief 给一个专属路径；需要别的路径就先问。"}},
-    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 9.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

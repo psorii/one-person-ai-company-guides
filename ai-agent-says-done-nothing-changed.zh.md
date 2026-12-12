@@ -79,7 +79,7 @@ agent 可以看着两千行 CSV 说「看起来没问题」。那不是检查，
 在 brief 里要求三行，退回任何 `done:` 里没有路径的答案。通常两轮就够。
 
 ### 多少钱？
-创始价每月 $9.99，一键取消。详见[价格页](https://xynex.sekai.center/pricing)。
+创始价每月 $19.99，一键取消。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -88,7 +88,7 @@ agent 可以看着两千行 CSV 说「看起来没问题」。那不是检查，
   "mainEntity": [
     {"@type": "Question", "name": "这套东西对所有 agent 都适用吗？", "acceptedAnswer": {"@type": "Answer", "text": "适用。格式是纯 Markdown；Claude Code 读 CLAUDE.md，Codex 与其他工具读 AGENTS.md。"}},
     {"@type": "Question", "name": "如果它还是说完成但没文件？", "acceptedAnswer": {"@type": "Answer", "text": "在 brief 里要求三行，退回任何 done 里没有路径的答案。通常两轮就够。"}},
-    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 9.99 美元，一键取消。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 19.99 美元，一键取消。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

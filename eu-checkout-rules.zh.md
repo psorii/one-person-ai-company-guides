@@ -60,7 +60,7 @@
 不行。要求是在销售点出现；条款页放的是详细内容。
 
 ### 多少钱？
-欧盟检查每个结帐页 $59。若还要 agent 侧的关卡，模板包创始价每月 $9.99，或每年 $79。详见[价格页](https://xynex.sekai.center/pricing)。
+欧盟检查每个结帐页 $59。若还要 agent 侧的关卡，模板包创始价每月 $19.99，或每年 $79。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -69,7 +69,7 @@
   "mainEntity": [
     {"@type": "Question", "name": "每个欧盟国家都需要撤回按钮吗？", "acceptedAnswer": {"@type": "Answer", "text": "德国的执法最响，欧盟消费者规则方向一致。卖到德国，就当它是必须。"}},
     {"@type": "Question", "name": "保证说明只放条款页可以吗？", "acceptedAnswer": {"@type": "Answer", "text": "不行。要求是在销售点出现；条款页放的是详细内容。"}},
-    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "欧盟检查每个结帐页 59 美元。模板包创始价每月 9.99 美元，或每年 79 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "欧盟检查每个结帐页 59 美元。模板包创始价每月 19.99 美元，或每年 79 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

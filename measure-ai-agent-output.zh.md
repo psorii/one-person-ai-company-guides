@@ -60,7 +60,7 @@ W3  | 11       | 18%    | 35k        | 拆出检查角色
 产出了一个别人不用问你「这是什么意思」就能用的档案。
 
 ### 模板包多少钱？
-创始价每月 $9.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
+创始价每月 $19.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -69,7 +69,7 @@ W3  | 11       | 18%    | 35k        | 拆出检查角色
   "mainEntity": [
     {"@type": "Question", "name": "要多久数字才有意义？", "acceptedAnswer": {"@type": "Answer", "text": "三周。一周是噪音，两周是迹象，三周才是趋势。"}},
     {"@type": "Question", "name": "什么算一个任务？", "acceptedAnswer": {"@type": "Answer", "text": "产出了一个别人不用问你这是什么意思就能用的档案。"}},
-    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 9.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 19.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

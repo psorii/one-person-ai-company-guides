@@ -76,7 +76,7 @@ Not by default. Codex reads `AGENTS.md`. Keep `CLAUDE.md` as the authority and m
 Yes if you never edit one without the other. In practice that fails within a week; a pointer does not.
 
 ### What does the pack cost?
-$9.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
+$19.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

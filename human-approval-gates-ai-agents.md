@@ -54,7 +54,7 @@ About two minutes per outward action and twenty minutes a day in total, if you b
 
 ## Get the gate list and templates
 
-The approval-gate file, the request format, the env names file and a "before anything goes out" checklist are part of the **One-Person AI Company Pack**, along with roles, briefs, status templates and prompts in English and Chinese. [See what's inside (US$9.99/month)](https://xynex.sekai.center/pricing).
+The approval-gate file, the request format, the env names file and a "before anything goes out" checklist are part of the **One-Person AI Company Pack**, along with roles, briefs, status templates and prompts in English and Chinese. [See what's inside (US$19.99/month)](https://xynex.sekai.center/pricing).
 
 ## FAQ
 

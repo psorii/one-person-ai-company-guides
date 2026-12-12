@@ -72,7 +72,7 @@ Every time a rule changes, and once a quarter. Otherwise the file drifts back to
 Yes. The checks are about structure and specificity, not style.
 
 ### What does the pack cost?
-$9.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
+$19.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

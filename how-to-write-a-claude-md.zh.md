@@ -108,7 +108,7 @@ next: <一个动作或卡点>
 Codex 与其他多数工具读 `AGENTS.md`。保留一份权威档，另一份指向它。
 
 ### 模板包多少钱？
-创始价每月 $9.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
+创始价每月 $19.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -117,7 +117,7 @@ Codex 与其他多数工具读 `AGENTS.md`。保留一份权威档，另一份�
   "mainEntity": [
     {"@type": "Question", "name": "CLAUDE.md 该多长？", "acceptedAnswer": {"@type": "Answer", "text": "700 字以内。一屏是目标，两屏是上限。"}},
     {"@type": "Question", "name": "Codex 会读 CLAUDE.md 吗？", "acceptedAnswer": {"@type": "Answer", "text": "Codex 与其他多数工具读 AGENTS.md。保留一份权威档，另一份指向它。"}},
-    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 9.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 19.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

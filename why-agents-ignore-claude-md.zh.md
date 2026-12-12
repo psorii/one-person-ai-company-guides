@@ -89,7 +89,7 @@ context 档不是文件说明，它是你手上最接近管理的东西。那就
 一样。两边保持同样的五条核心规则，避免某个工具拿到弱化版。
 
 ### 多少钱？
-创始价每月 $9.99。详见[价格页](https://xynex.sekai.center/pricing)。
+创始价每月 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -98,7 +98,7 @@ context 档不是文件说明，它是你手上最接近管理的东西。那就
   "mainEntity": [
     {"@type": "Question", "name": "CLAUDE.md 该多长？", "acceptedAnswer": {"@type": "Answer", "text": "规则一屏，其余按需载入。长文件每个任务都在付费，还会稀释每一条规则。"}},
     {"@type": "Question", "name": "AGENTS.md 也一样吗？", "acceptedAnswer": {"@type": "Answer", "text": "一样。两边保持同样的五条核心规则，避免某个工具拿到弱化版。"}},
-    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 9.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

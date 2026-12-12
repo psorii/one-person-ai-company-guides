@@ -55,7 +55,7 @@ No. The theme is the frame; the answer layer is the text customers read when som
 It can, but it inherits the source language of the fields it reads. Fix the fields and the answers follow.
 
 ### What does the audit cost?
-$149 per store, five business days. The template pack, if you run agents on the store, is $9.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
+$149 per store, five business days. The template pack, if you run agents on the store, is $19.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

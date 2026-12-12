@@ -70,7 +70,7 @@ Deliver the file → reopen it against your brief's checklist → update STATUS/
 
 ## Get the full folder
 
-The template above is one file of the **One-Person AI Company Pack**, which also includes five role briefs, a ranked board, status and weekly-report templates, approval gates, six checklists and seven prompts in English and Chinese. [See what's inside (US$9.99/month)](https://xynex.sekai.center/pricing).
+The template above is one file of the **One-Person AI Company Pack**, which also includes five role briefs, a ranked board, status and weekly-report templates, approval gates, six checklists and seven prompts in English and Chinese. [See what's inside (US$19.99/month)](https://xynex.sekai.center/pricing).
 
 ## FAQ
 

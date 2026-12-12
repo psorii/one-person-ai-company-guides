@@ -54,7 +54,7 @@ brief 四部分：可检查的目标、要读的文件、写到哪个文件夹�
 
 ## 直接用现成的文件夹
 
-**「一人 AI 公司模板包」** 就是这套结构的空白版：工作区说明、5 个角色、看板、brief 与状态模板、6 份清单、7 个提示词、3 个填写示例，中英双语。纯 Markdown、CSV、JSON，Claude Code、Codex、Cursor 都能用。[查看包含内容和价格（每月 9.99 美元）](https://xynex.sekai.center/pricing) · [中文介绍页](https://xynex.sekai.center/zh/)
+**「一人 AI 公司模板包」** 就是这套结构的空白版：工作区说明、5 个角色、看板、brief 与状态模板、6 份清单、7 个提示词、3 个填写示例，中英双语。纯 Markdown、CSV、JSON，Claude Code、Codex、Cursor 都能用。[查看包含内容和价格（每月 19.99 美元）](https://xynex.sekai.center/pricing) · [中文介绍页](https://xynex.sekai.center/zh/)
 
 ## 常见问题
 
@@ -71,7 +71,7 @@ brief 四部分：可检查的目标、要读的文件、写到哪个文件夹�
 按这套做法不会。发布、发消息、定价、花钱都是确认节点：AI 起草，你来执行。
 
 ### 模板包多少钱？
-每月 9.99 美元，加结账时显示的税费；订阅期间新版本发到邮箱。详见[价格页](https://xynex.sekai.center/pricing)。
+每月 19.99 美元，加结账时显示的税费；订阅期间新版本发到邮箱。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -83,7 +83,7 @@ brief 四部分：可检查的目标、要读的文件、写到哪个文件夹�
     {"@type": "Question", "name": "支持哪些 AI 工具？", "acceptedAnswer": {"@type": "Answer", "text": "能读文件夹里文件的智能体都行。Claude Code 读 CLAUDE.md；Codex 等读 AGENTS.md；Cursor 把 CLAUDE.md 加进项目规则。"}},
     {"@type": "Question", "name": "同时开几个会话合适？", "acceptedAnswer": {"@type": "Answer", "text": "先开三个：主管、开发、检查。同一时间最多 3 个开发会话做本周项目，因为负责人每天的审核时间是瓶颈。"}},
     {"@type": "Question", "name": "AI 会自己发帖或花钱吗？", "acceptedAnswer": {"@type": "Answer", "text": "按这套做法不会。发布、发消息、定价、花钱都是确认节点：AI 起草，你来执行。"}},
-    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "每月 9.99 美元，加结账时显示的税费；订阅期间新版本发到邮箱。详见 https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "每月 19.99 美元，加结账时显示的税费；订阅期间新版本发到邮箱。详见 https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

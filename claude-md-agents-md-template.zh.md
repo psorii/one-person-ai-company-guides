@@ -70,7 +70,7 @@ Claude Code 在一个文件夹里启动时会读 `CLAUDE.md`；Codex 和不少�
 
 ## 完整文件夹
 
-上面的模板只是 **「一人 AI 公司模板包」** 里的一个文件。包里还有 5 个角色 brief、点子看板、状态和周报模板、确认节点、6 份清单、7 个提示词，中英双语。[查看包含内容（每月 9.99 美元）](https://xynex.sekai.center/pricing) · [中文介绍页](https://xynex.sekai.center/zh/)
+上面的模板只是 **「一人 AI 公司模板包」** 里的一个文件。包里还有 5 个角色 brief、点子看板、状态和周报模板、确认节点、6 份清单、7 个提示词，中英双语。[查看包含内容（每月 19.99 美元）](https://xynex.sekai.center/pricing) · [中文介绍页](https://xynex.sekai.center/zh/)
 
 ## 常见问题
 

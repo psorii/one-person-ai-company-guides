@@ -76,7 +76,7 @@ Most people add sessions faster than they add structure, then conclude that agen
 
 ---
 
-*The full folder — 5 roles, 6 checklists, 7 prompts, 3 filled examples, 7 approval gates, English and Chinese — is $9.99/month at the founding price.*
+*The full folder — 5 roles, 6 checklists, 7 prompts, 3 filled examples, 7 approval gates, English and Chinese — is $19.99/month at the founding price.*
 
 ## FAQ
 
@@ -87,7 +87,7 @@ Start with three: lead, builder, checker. Add a fourth only when the status note
 Give every brief an owned path. A session that needs another path asks first.
 
 ### What does the pack cost?
-US$9.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
+US$19.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {
@@ -96,7 +96,7 @@ US$9.99/month at the founding price. See the [pricing page](https://xynex.sekai.
   "mainEntity": [
     {"@type": "Question", "name": "How many sessions should I run?", "acceptedAnswer": {"@type": "Answer", "text": "Start with three: lead, builder, checker. Add a fourth only when the status notes stay readable for a week."}},
     {"@type": "Question", "name": "How do I stop two sessions editing the same file?", "acceptedAnswer": {"@type": "Answer", "text": "Give every brief an owned path. A session that needs another path asks first."}},
-    {"@type": "Question", "name": "What does the pack cost?", "acceptedAnswer": {"@type": "Answer", "text": "US$9.99 per month at the founding price. Details: https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "What does the pack cost?", "acceptedAnswer": {"@type": "Answer", "text": "US$19.99 per month at the founding price. Details: https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

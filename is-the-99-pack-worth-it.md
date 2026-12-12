@@ -57,7 +57,7 @@ Templates: Markdown, CSV and JSON files. Nothing to install, nothing hosted, no 
 Yes, for your own company and client projects. Reselling the pack itself as a template product is the one thing the licence excludes.
 
 ### What does it cost?
-$9.99 per month at the founding price, or $79 per year. The monthly founding price moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
+$19.99 per month at the founding price, or $79 per year. The monthly founding price moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

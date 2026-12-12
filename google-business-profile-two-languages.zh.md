@@ -67,7 +67,7 @@
 可以，写在同一个字段：主要语言在前，第二语言一小段。
 
 ### 服务多少钱？
-每个地点 $99。若店里也跑 agent，模板包创始价每月 $9.99。详见[价格页](https://xynex.sekai.center/pricing)。
+每个地点 $99。若店里也跑 agent，模板包创始价每月 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -76,7 +76,7 @@
   "mainEntity": [
     {"@type": "Question", "name": "建第二个档案会被停用吗？", "acceptedAnswer": {"@type": "Answer", "text": "会。对多语言商家来说，重复是最常见的停用原因。"}},
     {"@type": "Question", "name": "描述可以两种语言都写吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，写在同一个字段：主要语言在前，第二语言一小段。"}},
-    {"@type": "Question", "name": "服务多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "每个地点 99 美元。若店里也跑 agent，模板包创始价每月 9.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "服务多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "每个地点 99 美元。若店里也跑 agent，模板包创始价每月 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

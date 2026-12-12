@@ -75,7 +75,7 @@ cp CLAUDE.md AGENTS.md   # 只在工具能接受同内容时
 可以，前提是你永远不会只改其中一份。实务上一周内就会失败；指针不会。
 
 ### 模板包多少钱？
-创始价每月 $9.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
+创始价每月 $19.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -84,7 +84,7 @@ cp CLAUDE.md AGENTS.md   # 只在工具能接受同内容时
   "mainEntity": [
     {"@type": "Question", "name": "Codex 会读 CLAUDE.md 吗？", "acceptedAnswer": {"@type": "Answer", "text": "预设不会。Codex 读 AGENTS.md。让 CLAUDE.md 当权威，AGENTS.md 只写两行指针。"}},
     {"@type": "Question", "name": "直接复制 CLAUDE.md 成 AGENTS.md 可以吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，前提是你永远不会只改其中一份。实务上一周内就会失败；指针不会。"}},
-    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 9.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 19.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

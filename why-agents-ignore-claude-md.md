@@ -93,7 +93,7 @@ One screen for the rules, everything else on demand. A long file costs tokens on
 Yes. Keep the five core rules identical in both files so no tool gets a weaker version.
 
 ### What does the pack cost?
-US$9.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
+US$19.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {
@@ -102,7 +102,7 @@ US$9.99/month at the founding price. See the [pricing page](https://xynex.sekai.
   "mainEntity": [
     {"@type": "Question", "name": "How long should CLAUDE.md be?", "acceptedAnswer": {"@type": "Answer", "text": "One screen for the rules, everything else on demand. A long file costs tokens on every task and dilutes every rule."}},
     {"@type": "Question", "name": "Does the same apply to AGENTS.md?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Keep the five core rules identical in both files so no tool gets a weaker version."}},
-    {"@type": "Question", "name": "What does the pack cost?", "acceptedAnswer": {"@type": "Answer", "text": "US$9.99 per month at the founding price. Details: https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "What does the pack cost?", "acceptedAnswer": {"@type": "Answer", "text": "US$19.99 per month at the founding price. Details: https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

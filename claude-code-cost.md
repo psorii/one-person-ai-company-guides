@@ -71,7 +71,7 @@ Yes. The root file is loaded on every task, so its size multiplies by the number
 Only for mechanical work. On design and debugging, a cheaper model usually costs more in rework.
 
 ### What does the pack cost?
-$9.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
+$19.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

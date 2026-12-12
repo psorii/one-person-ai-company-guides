@@ -110,7 +110,7 @@ Under 700 words. One screen is the target, two is the limit.
 Codex and most other agents read `AGENTS.md`. Keep one file as the authority and point the other at it.
 
 ### What does the pack cost?
-$9.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
+$19.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

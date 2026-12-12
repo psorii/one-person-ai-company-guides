@@ -54,7 +54,7 @@ No. The attributes matter more than the format; most platforms accept a CSV with
 Quarterly, and after any catalog import. New SKUs usually arrive with the same blanks.
 
 ### What does it cost?
-The catalog audit is $99 per catalog. The template pack, if you run agents on the store too, is $9.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
+The catalog audit is $99 per catalog. The template pack, if you run agents on the store too, is $19.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

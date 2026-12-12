@@ -67,7 +67,7 @@ Yes. Duplicates are the most common suspension reason for multi-language busines
 Yes, in one field: local language first, then a short block in the second language.
 
 ### What does the service cost?
-$99 per location for the profile pass. The template pack, if you run agents on the business, is $9.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
+$99 per location for the profile pass. The template pack, if you run agents on the business, is $19.99/month at the founding price. See the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

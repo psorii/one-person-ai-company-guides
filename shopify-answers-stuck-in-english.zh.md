@@ -55,7 +55,7 @@
 可以，但它继承所读字段的源语言。字段修好，回复自然跟上。
 
 ### 检查多少钱？
-每店 $149，5 个工作日。若店里也跑 agent，模板包创始价每月 $9.99。详见[价格页](https://xynex.sekai.center/pricing)。
+每店 $149，5 个工作日。若店里也跑 agent，模板包创始价每月 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -64,7 +64,7 @@
   "mainEntity": [
     {"@type": "Question", "name": "这跟翻译主题一样吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一样。主题是框架，回答层是出问题时顾客读到的文字。"}},
     {"@type": "Question", "name": "AI 助手不能即时翻译吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，但它继承所读字段的源语言。字段修好，回复自然跟上。"}},
-    {"@type": "Question", "name": "检查多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "每店 149 美元，5 个工作日。若店里也跑 agent，模板包创始价每月 9.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "检查多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "每店 149 美元，5 个工作日。若店里也跑 agent，模板包创始价每月 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

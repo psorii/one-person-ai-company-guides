@@ -56,7 +56,7 @@ Morning: read the lead's status, answer every open question, approve or decline 
 
 ## Get the folder ready-made
 
-The **One-Person AI Company Pack** is this setup as an empty folder: workspace guide, five roles, board, brief and status templates, six checklists, seven prompts and three filled examples, in English and Simplified Chinese. It's plain Markdown, CSV and JSON, so it works with Claude Code, Codex or Cursor. [See what's inside and the price (US$9.99/month)](https://xynex.sekai.center/pricing).
+The **One-Person AI Company Pack** is this setup as an empty folder: workspace guide, five roles, board, brief and status templates, six checklists, seven prompts and three filled examples, in English and Simplified Chinese. It's plain Markdown, CSV and JSON, so it works with Claude Code, Codex or Cursor. [See what's inside and the price (US$19.99/month)](https://xynex.sekai.center/pricing).
 
 ## FAQ
 
@@ -73,7 +73,7 @@ Start with three: lead, builder and checker. We keep at most three build session
 Not with this setup. Publishing, messaging, pricing and spending are approval gates: the agent drafts, you act.
 
 ### What does the pack cost?
-US$9.99 per month plus any tax shown at checkout, with new versions sent by email while you're subscribed. Details are on the [pricing page](https://xynex.sekai.center/pricing).
+US$19.99 per month plus any tax shown at checkout, with new versions sent by email while you're subscribed. Details are on the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {
@@ -84,7 +84,7 @@ US$9.99 per month plus any tax shown at checkout, with new versions sent by emai
     {"@type": "Question", "name": "Which AI tools does this work with?", "acceptedAnswer": {"@type": "Answer", "text": "Any agent that can read files in a folder. Claude Code reads CLAUDE.md; Codex and many others read AGENTS.md; in Cursor you add CLAUDE.md to the project rules."}},
     {"@type": "Question", "name": "How many AI sessions should I run at once?", "acceptedAnswer": {"@type": "Answer", "text": "Start with three: lead, builder and checker. We keep at most three build sessions on this-week items at a time, because the owner's daily review is the bottleneck."}},
     {"@type": "Question", "name": "Will the agents post or spend money on their own?", "acceptedAnswer": {"@type": "Answer", "text": "Not with this setup. Publishing, messaging, pricing and spending are approval gates: the agent drafts, you act."}},
-    {"@type": "Question", "name": "What does the pack cost?", "acceptedAnswer": {"@type": "Answer", "text": "US$9.99 per month plus any tax shown at checkout, with new versions sent by email while you're subscribed. Details: https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "What does the pack cost?", "acceptedAnswer": {"@type": "Answer", "text": "US$19.99 per month plus any tax shown at checkout, with new versions sent by email while you're subscribed. Details: https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

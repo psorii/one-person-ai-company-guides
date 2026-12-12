@@ -88,7 +88,7 @@ agent 不需要有恶意才会让你亏钱。它只需要一句模糊的指令�
 代表那条规则不在它当下读的档案里。放到 `CLAUDE.md` 最上面，再用一个会诱发违规的任务测一次。
 
 ### 模板包多少钱？
-创始价每月 $9.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
+创始价每月 $19.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -97,7 +97,7 @@ agent 不需要有恶意才会让你亏钱。它只需要一句模糊的指令�
   "mainEntity": [
     {"@type": "Question", "name": "我是不是该用技术控制，而不是规则？", "acceptedAnswer": {"@type": "Answer", "text": "规则管判断，技术控制管硬上限，两个都要：发布用规则，花费用帐户额度。"}},
     {"@type": "Question", "name": "如果 agent 还是不理关卡？", "acceptedAnswer": {"@type": "Answer", "text": "代表那条规则不在它当下读的档案里。放到 CLAUDE.md 最上面，再用一个会诱发违规的任务测一次。"}},
-    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 9.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 19.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

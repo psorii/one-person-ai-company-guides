@@ -72,7 +72,7 @@
 可以。這些檢查看的是結構與具體性，不是風格。
 
 ### 模板包多少錢？
-創始價每月 $9.99，或每年 $79。2026-12-01 調回 $19.99。詳見[價格頁](https://xynex.sekai.center/pricing)。
+創始價每月 $19.99，或每年 $79。2026-12-01 調回 $19.99。詳見[價格頁](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -81,7 +81,7 @@
   "mainEntity": [
     {"@type": "Question", "name": "多久跑一次？", "acceptedAnswer": {"@type": "Answer", "text": "每次改規則就跑，另外每季一次。否則檔案會漂回散文。"}},
     {"@type": "Question", "name": "可以檢查別人寫的檔案嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。這些檢查看的是結構與具體性，不是風格。"}},
-    {"@type": "Question", "name": "模板包多少錢？", "acceptedAnswer": {"@type": "Answer", "text": "創始價每月 9.99 美元，或每年 79 美元。2026-12-01 調回 19.99 美元。詳情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "模板包多少錢？", "acceptedAnswer": {"@type": "Answer", "text": "創始價每月 19.99 美元，或每年 79 美元。2026-12-01 調回 19.99 美元。詳情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

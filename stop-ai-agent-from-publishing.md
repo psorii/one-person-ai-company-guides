@@ -88,7 +88,7 @@ Rules cover judgement calls; technical controls cover hard limits. Use both: a r
 That means the rule is not in the file it reads at that moment. Put it at the top of `CLAUDE.md`, then test with a task that tempts a violation.
 
 ### What does the pack cost?
-$9.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
+$19.99 per month at the founding price, or $79 per year. It moves to $19.99 on 2026-12-01. Details on the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

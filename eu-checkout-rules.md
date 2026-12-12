@@ -60,7 +60,7 @@ The German enforcement is the loudest, and the EU-wide consumer rules push the s
 No. The requirement is a notice at the point of sale; the terms page is where the details live.
 
 ### What does the pack cost?
-The EU check is $59 per checkout. The template pack, if you want the agent-side gates as well, is $9.99/month at the founding price, or $79/year. See the [pricing page](https://xynex.sekai.center/pricing).
+The EU check is $59 per checkout. The template pack, if you want the agent-side gates as well, is $19.99/month at the founding price, or $79/year. See the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {

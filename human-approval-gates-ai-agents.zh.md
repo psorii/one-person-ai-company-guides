@@ -54,7 +54,7 @@ CHECKOUT_SUCCESS_URL=
 
 ## 拿走清单和模板
 
-确认节点文件、请示格式、变量名文件和「对外发布前确认」清单都在 **「一人 AI 公司模板包」** 里，另有角色、brief、状态模板和提示词，中英双语。[查看包含内容（每月 9.99 美元）](https://xynex.sekai.center/pricing) · [中文介绍页](https://xynex.sekai.center/zh/)
+确认节点文件、请示格式、变量名文件和「对外发布前确认」清单都在 **「一人 AI 公司模板包」** 里，另有角色、brief、状态模板和提示词，中英双语。[查看包含内容（每月 19.99 美元）](https://xynex.sekai.center/pricing) · [中文介绍页](https://xynex.sekai.center/zh/)
 
 ## 常见问题
 

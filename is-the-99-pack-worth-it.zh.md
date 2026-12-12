@@ -57,7 +57,7 @@
 可以，自己的公司和客户专案都行。唯一不允许的是把模板包本身当模板产品转售。
 
 ### 多少钱？
-创始价每月 $9.99，或每年 $79。月付创始价在 2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
+创始价每月 $19.99，或每年 $79。月付创始价在 2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -66,7 +66,7 @@
   "mainEntity": [
     {"@type": "Question", "name": "这是软体还是模板？", "acceptedAnswer": {"@type": "Answer", "text": "模板。Markdown、CSV、JSON 档案。不用安装、不托管、本站不用注册。"}},
     {"@type": "Question", "name": "可以用在客户专案吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，自己的公司和客户专案都行。唯一不允许的是把模板包本身当模板产品转售。"}},
-    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 9.99 美元，或每年 79 美元。月付创始价在 2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 19.99 美元，或每年 79 美元。月付创始价在 2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

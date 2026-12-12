@@ -54,7 +54,7 @@ agent 回答「这个能不能装在我的桌上」时，不是在摘要你的�
 每季一次，加上每次目录汇入之后。新 SKU 通常带着同样的空格进来。
 
 ### 多少钱？
-目录检查每个目录 $99。若店里也跑 agent，模板包创始价每月 $9.99。详见[价格页](https://xynex.sekai.center/pricing)。
+目录检查每个目录 $99。若店里也跑 agent，模板包创始价每月 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -63,7 +63,7 @@ agent 回答「这个能不能装在我的桌上」时，不是在摘要你的�
   "mainEntity": [
     {"@type": "Question", "name": "需要特殊 feed 格式吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。属性比格式重要，多数平台吃带这些字段的 CSV。"}},
     {"@type": "Question", "name": "多久检查一次？", "acceptedAnswer": {"@type": "Answer", "text": "每季一次，加上每次目录汇入之后。新 SKU 通常带着同样的空格进来。"}},
-    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "目录检查每个目录 99 美元。模板包创始价每月 9.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "目录检查每个目录 99 美元。模板包创始价每月 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

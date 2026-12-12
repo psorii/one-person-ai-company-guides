@@ -83,7 +83,7 @@ Yes. The format is plain Markdown; Claude Code reads `CLAUDE.md`, Codex and most
 Make the brief ask for the three lines, then reject any answer where `done:` has no path. Two rounds is usually enough.
 
 ### What does the pack cost?
-US$9.99/month at the founding price, cancel in one click. See the [pricing page](https://xynex.sekai.center/pricing).
+US$19.99/month at the founding price, cancel in one click. See the [pricing page](https://xynex.sekai.center/pricing).
 
 ```json-ld
 {
@@ -92,7 +92,7 @@ US$9.99/month at the founding price, cancel in one click. See the [pricing page]
   "mainEntity": [
     {"@type": "Question", "name": "Does this work with any agent?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The format is plain Markdown; Claude Code reads CLAUDE.md, Codex and most others read AGENTS.md."}},
     {"@type": "Question", "name": "What if my agent still says \"done\" with no file?", "acceptedAnswer": {"@type": "Answer", "text": "Make the brief ask for the three lines, then reject any answer where done has no path. Two rounds is usually enough."}},
-    {"@type": "Question", "name": "What does the pack cost?", "acceptedAnswer": {"@type": "Answer", "text": "US$9.99 per month at the founding price, cancel in one click. Details: https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "What does the pack cost?", "acceptedAnswer": {"@type": "Answer", "text": "US$19.99 per month at the founding price, cancel in one click. Details: https://xynex.sekai.center/pricing"}}
   ]
 }
 ```

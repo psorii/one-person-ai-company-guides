@@ -71,7 +71,7 @@ agent 打开同一个两千行档案三次，就付三次。brief 写「看一�
 只在机械工作上。设计与除错上，便宜模型通常用重工把钱花回来。
 
 ### 模板包多少钱？
-创始价每月 $9.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
+创始价每月 $19.99，或每年 $79。2026-12-01 调回 $19.99。详见[价格页](https://xynex.sekai.center/pricing)。
 
 ```json-ld
 {
@@ -80,7 +80,7 @@ agent 打开同一个两千行档案三次，就付三次。brief 写「看一�
   "mainEntity": [
     {"@type": "Question", "name": "档案小一点真的比较省？", "acceptedAnswer": {"@type": "Answer", "text": "真的。根目录档案每个任务都载入，它的大小会乘上任务数。"}},
     {"@type": "Question", "name": "该换便宜模型省钱吗？", "acceptedAnswer": {"@type": "Answer", "text": "只在机械工作上。设计与除错上，便宜模型通常用重工把钱花回来。"}},
-    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 9.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
+    {"@type": "Question", "name": "模板包多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "创始价每月 19.99 美元，或每年 79 美元。2026-12-01 调回 19.99 美元。详情：https://xynex.sekai.center/pricing"}}
   ]
 }
 ```
